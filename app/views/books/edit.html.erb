@@ -1,0 +1,29 @@
+<% content_for :title, "Editing book" %>
+
+<h1> Edit Book </h1>
+
+<% if @book.errors.any? %>
+  <% @book.errors.full_messages.each do |msg| %>
+       <%= msg %>
+  <% end %>
+<% end %>
+
+<%= form_with(model: @book, local: true) do |f| %>
+  <p>
+    <%= f.label :title %> <br/>
+    <%= f.text_field :title %> 
+  </p>
+
+  <p>
+    <%= f.label :description %> <br/>
+    <%= f.textarea :description %> 
+  </p>
+
+  <p>
+    <%= f.submit %>
+  </p>
+
+<% end %>
+
+<%= link_to 'Book List Page', books_path %>
+

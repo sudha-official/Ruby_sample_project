@@ -1,0 +1,7 @@
+@import "bootstrap";  // Example import
+@import "custom";     // Another custom SCSS file
+
+@import 'bootstrap/dist/css/bootstrap';
+.navbar-custom {
+  background-color: rgb(35, 34, 33) !important;
+}
